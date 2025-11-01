@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الجرائم الإلكترونية</title>
+
+  <!-- خط جميل -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    /* رأس الصفحة */
+    header {
+      background: linear-gradient(90deg, #002855, #005599);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header img {
+      width: 80px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    /* شريط التنقل */
+    nav {
+      background-color: #004a88;
+      text-align: center;
+      padding: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+      text-decoration: underline;
+    }
+
+    /* المحتوى الرئيسي */
+    main {
+      padding: 30px 20px;
+      text-align: center;
+      animation: fadeIn 1.2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section {
+      background: white;
+      margin: 20px auto;
+      padding: 25px;
+      max-width: 900px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    section img {
+      margin-top: 15px;
+      transition: transform 0.4s ease;
+    }
+
+    section img:hover {
+      transform: scale(1.1);
+    }
+
+    /* تذييل */
+    footer {
+      background-color: #002855;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.95em;
+      margin-top: 30px;
+    }
+
+    /* زر العودة للأعلى */
+    #top-btn {
+      position: fixed;
+      bottom: 25px;
+      left: 25px;
+      background-color: #005599;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 18px;
+      display: none;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+
+    #top-btn:hover {
+      background-color: #003366;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/3208/3208750.png" alt="شعار الموقع">
+    <h1>الجرائم الإلكترونية</h1>
+    <p>احمِ نفسك في العالم الرقمي</p>
+  </header>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="types.html">الأنواع</a>
+    <a href="protection.html">الحماية</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>مرحبًا بك في موقع الجرائم الإلكترونية</h2>
+      <p>
+        في عصر التكنولوجيا الحديث، أصبحت الجرائم الإلكترونية تهديدًا متزايدًا للأفراد والمجتمعات.  
+        يهدف هذا الموقع إلى توعية المستخدمين حول كيفية حماية أنفسهم من المخاطر الرقمية.
+      </p>
+      <img src="https://cdn-icons-png.flaticon.com/512/3176/3176366.png" width="200" alt="جرائم إلكترونية">
+    </section>
+
+    <section>
+      <h3>ما هي الجريمة الإلكترونية؟</h3>
+      <p>
+        هي أي فعل غير قانوني يتم عبر الإنترنت أو الأجهزة الإلكترونية.  
+        يمكن أن تشمل سرقة الهوية، الاحتيال المالي، أو اختراق الحسابات الشخصية.
+      </p>
+    </section>
+
+    <section>
+      <h3>أثرها على المجتمع</h3>
+      <p>
+        تؤدي الجرائم الإلكترونية إلى خسائر مالية ضخمة، وتدمير الثقة في التعاملات الرقمية،  
+        إضافةً إلى أضرار نفسية وضغوط على الأفراد المتضررين.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 موقع الجرائم الإلكترونية | إعداد: <strong>إسراء السرابطة</strong></p>
+  </footer>
+
+  <button id="top-btn" title="العودة للأعلى">↑</button>
+
+  <script>
+    // زر العودة للأعلى
+    const btn = document.getElementById("top-btn");
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+    btn.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أنواع الجرائم الإلكترونية</title>
+  <style>
+    body {font-family: "Cairo", sans-serif; background-color: #f4f6f8; margin: 0;}
+    header, footer {background-color: #003366; color: white; text-align: center; padding: 20px;}
+    nav {background-color: #005599; text-align: center; padding: 10px;}
+    nav a {color: white; text-decoration: none; margin: 0 15px; font-weight: bold;}
+    nav a:hover {text-decoration: underline;}
+    main {padding: 20px; text-align: center;}
+    section {
+      background: white; margin: 20px auto; padding: 20px;
+      max-width: 800px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>أنواع الجرائم الإلكترونية</h1>
+</header>
+
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="types.html">الأنواع</a>
+  <a href="protection.html">الحماية</a>
+  <a href="contact.html">تواصل معنا</a>
+</nav>
+
+<main>
+  <section>
+    <h2>أشهر أنواع الجرائم الإلكترونية</h2>
+    <ul style="text-align: right; line-height: 2;">
+      <li><strong>الاحتيال الإلكتروني:</strong> مثل النصب عبر البريد الإلكتروني أو المواقع المزيفة.</li>
+      <li><strong>الابتزاز الإلكتروني:</strong> تهديد الضحية بنشر معلومات خاصة مقابل المال.</li>
+      <li><strong>اختراق الحسابات:</strong> سرقة كلمات المرور والوصول إلى بيانات المستخدمين.</li>
+      <li><strong>سرقة الهوية:</strong> استخدام بيانات شخص آخر لارتكاب جرائم.</li>
+      <li><strong>نشر البرمجيات الخبيثة:</strong> مثل الفيروسات التي تضر الأجهزة أو تسرق البيانات.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>حقائق مهمة</h3>
+    <p>
+      تشير الإحصاءات إلى أن الجرائم الإلكترونية في ازدياد مستمر بنسبة تفوق 20% سنويًا على مستوى العالم.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 موقع الجرائم الإلكترونية | إعداد: <strong>إسراء السرابطة</strong></p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طرق الحماية من الجرائم الإلكترونية</title>
+  <style>
+    body {font-family: "Cairo", sans-serif; background-color: #f4f6f8; margin: 0;}
+    header, footer {background-color: #003366; color: white; text-align: center; padding: 20px;}
+    nav {background-color: #005599; text-align: center; padding: 10px;}
+    nav a {color: white; text-decoration: none; margin: 0 15px; font-weight: bold;}
+    nav a:hover {text-decoration: underline;}
+    main {padding: 20px; text-align: center;}
+    section {
+      background: white; margin: 20px auto; padding: 20px;
+      max-width: 800px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>طرق الحماية من الجرائم الإلكترونية</h1>
+</header>
+
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="types.html">الأنواع</a>
+  <a href="protection.html">الحماية</a>
+  <a href="contact.html">تواصل معنا</a>
+</nav>
+
+<main>
+  <section>
+    <h2>نصائح للحماية من الجرائم الإلكترونية</h2>
+    <ul style="text-align: right; line-height: 2;">
+      <li>استخدم كلمات مرور قوية ومختلفة لكل حساب.</li>
+      <li>فعّل التحقق بخطوتين لحساباتك المهمة.</li>
+      <li>لا تضغط على الروابط المشبوهة في الرسائل أو البريد الإلكتروني.</li>
+      <li>قم بتحديث برامج الحماية ونظام التشغيل بانتظام.</li>
+      <li>تجنب مشاركة المعلومات الشخصية على الإنترنت.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>نصيحة ذهبية 💡</h3>
+    <p>إذا شعرت بأي نشاط مريب على حساباتك، قم بتغيير كلمات المرور فورًا وأبلغ الجهات المختصة.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 موقع الجرائم الإلكترونية | إعداد: <strong>إسراء السرابطة</strong></p>
+</footer>
+
+</body>
+</html>
